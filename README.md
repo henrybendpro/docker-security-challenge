@@ -1,6 +1,6 @@
 # Docker Security Challenge
 
-This project demonstrates how to deploy a basic web service using Docker while applying strict security controls at both the container and host levels. It includes firewall hardening, privilege reduction, monitoring, and a simulated vulnerability for educational purposes.
+This project demonstrates how to deploy a basic web service using Docker while applying strict security controls at both the container and host levels. It includes firewall hardening, privilege reduction, monitoring, and a simulated vulnerability for profesional purposes.
 
 # Project Overview
 
@@ -62,6 +62,16 @@ Only the following traffic is allowed:
   - Established and related connections
 
 All other traffic is dropped by default.
+    ```bash
+    sudo iptables -A INPUT -p tcp --dport 22 -j ACCEPT
+    sudo iptables -A INPUT -p tcp --dport 8080 -j ACCEPT 
+    sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+    sudo iptables -A INPUT -j DROP 
+    sudo iptables -A OUTPUT -p udp --dport 53 -j ACCEPT
+    sudo iptables -A OUTPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+    sudo iptables -A OUTPUT -j DROP 
+    ```
+
 
 # GitHub Publication Strategy
 
@@ -72,6 +82,5 @@ GitHub requires HTTPS (port 443) for repository access. To comply with the exerc
 
 This ensures secure publication without compromising the exercise’s security requirements.
 
-# docker-security-challenge
-# docker-security-challenge
+
 # docker-security-challenge

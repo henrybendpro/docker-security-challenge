@@ -14,7 +14,7 @@ This project demonstrates how to deploy a basic web service using Docker while a
 
 ## How to Run the Service
 
-### 1. Install Docker (if not already installed)
+### 1. Install Docker
 ```bash
 sudo apt update
 sudo apt install docker.io -y
@@ -100,4 +100,5 @@ This ensures secure publication without compromising the exercise’s security r
 ## Repository
 
 **Name**: `docker-security-challenge`
+# docker-security-challenge
 # docker-security-challenge

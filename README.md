@@ -101,4 +101,3 @@ This ensures secure publication without compromising the exercise’s security r
 
 **Name**: `docker-security-challenge`
 # docker-security-challenge
-# docker-security-challenge
